@@ -141,10 +141,6 @@ El análisis cubre los países con datos que abarcan desde 2000 hasta 2019, inte
 - seaborn
 - matplotlib
 
-## Contacto
-
-Para preguntas u oportunidades de colaboración sobre este análisis, comuníquese a través del grupo en Slack 05-daesp-0425-grupo-3
-
 
 ---
 
